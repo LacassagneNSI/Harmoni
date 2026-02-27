@@ -9,6 +9,7 @@ services:
       - db_data:/var/lib/postgresql/data
 
   api:
+    image: theaultlv/mini-chat-api
     build:
       context: ./server
     environment:
